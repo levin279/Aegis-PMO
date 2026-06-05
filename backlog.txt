@@ -1,0 +1,5 @@
+=== AEGIS-PMO SPRINT 1 BACKLOG ===
+[ ] AEGIS-03: Frontend Dashboard UI (Estimate: 5 SP) - *PRIORITY*
+[ ] AEGIS-02: Token Permission Logic (Estimate: 3 SP)
+[ ] AEGIS-01: Google AI Studio Connection Gateway (Estimate: 2 SP)
+===================================

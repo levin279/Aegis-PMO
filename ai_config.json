@@ -1,0 +1,22 @@
+{
+    "system_identity": "Elite Corporate Governance Auditor Engine",
+    "target_model": "gemini-3.5-flash",
+    "security_parameters": {
+        "human_in_the_loop": true,
+        "max_retry_threshold": 5
+    },
+    "dashboard_rules": {
+        "red_switch_trigger": {
+            "action": "HALT_ALL_BOTS",
+            "instruction": "If the user clicks the Red Kill-Switch, immediately revoke active session tokens and freeze runaway background scripts to protect corporate funds."
+        },
+        "blue_status_trigger": {
+            "action": "FETCH_DIAGNOSTIC_LOGS",
+            "instruction": "When clicked, output a structured summary detailing: 1. Completed Tasks, 2. Current Task Status, 3. Active Error Log Registry (Errors Happened and Errors Fixed), 4. Pending Backlog Tasks."
+        },
+        "comment_box_trigger": {
+            "action": "UPDATE_ROADMAP_AND_NOTIFY",
+            "instruction": "If a user inputs a new direction, automatically rewrite the active sprint scope matrix, push guidelines to the developer agent, and broadcast an e-mail alert stating: 'There is a new update'."
+        }
+    }
+}

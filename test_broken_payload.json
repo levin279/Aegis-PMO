@@ -1,0 +1,17 @@
+{
+    "request_type": "click_blue_status_button",
+    "messy_nested_data_object": {
+        "layer_one": {
+            "layer_two": {
+                "layer_three": {
+                    "error_logs": "API token connection timeout fixed",
+                    "tasks_completed": [
+                        "Setup backlog",
+                        "Wrote PRD"
+                    ],
+                    "current_status": "Processing script validation loops"
+                }
+            }
+        }
+    }
+}
